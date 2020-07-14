@@ -1,4 +1,4 @@
-Enter your next meeting in the table below. Order by date descending, alphabetical ascending. Remove any expired meetings. You can lookup the TZDatabase timezones [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
+Enter your next meeting in the table below. Order by date descending, org alphabetical ascending. Remove any expired meetings. You can lookup the TZDatabase timezones [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). And if anyone asks where you found out about their meeting, give them this page's URL. Maybe give it to them even if they don't ask. 😄 
 
 The Perl Weekly editors would also love to share your event on [the Perl Weekly](https://perlweekly.com/events.html) site and in the newsletter.
 To make that easy, after you added the event here, please send a pull-request adding your event to [this JSON file](https://github.com/szabgab/perlweekly/blob/master/src/events.json) as well.
