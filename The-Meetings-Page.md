@@ -5,6 +5,9 @@ To make that easy, after you added the event here, please send a pull-request ad
 
 |When|Org|Where|Language|Notes|
 |-|-|-|-|-|
+|2020/07/14 19:00 America/Los Angeles (UTC-7:00)|SanDiego.pm|https://us02web.zoom.us/j/89639199931|English|http://blogs.perl.org/users/bob/2020/07/sandiegopm-meeting-tuesday-july-14th-2020.html|
 |2020/07/23 18:30 America/Chicago (UTC-5:00)|Chicago.pm|https://meet.google.com/aze-unbw-bcu|English|http://blogs.perl.org/users/david_mertens/2020/07/chicagopm-virtual-meeting-july-23.html|
+
+
 
 
