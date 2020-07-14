@@ -6,5 +6,5 @@ Enter your meeting in the table below. Order by date descending, alphabetical as
 |2020/07/23 18:30 America/Chicago (UTC-5:00)|Chicago.pm|https://meet.google.com/aze-unbw-bcu|English|http://blogs.perl.org/users/david_mertens/2020/07/chicagopm-virtual-meeting-july-23.html|
 
 
-The Perl Weekly editors would also love to share your event on [the Perl Weekly](https://perlweekly.com/events.html) site and in our newsletter.
+The Perl Weekly editors would also love to share your event on [the Perl Weekly](https://perlweekly.com/events.html) site and in the newsletter.
 To make that easy, after you added the event here, please send a pull-request adding your event to [this JSON file](https://github.com/szabgab/perlweekly/blob/master/src/events.json) as well.
