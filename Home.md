@@ -16,6 +16,6 @@ to which @jhannah replied:
 
 Sooooooo...
 
-I'm calling on all Perl Monger groups to add their next meeting to [The Meetings Page](../The-Meetings-Page). The format is a simple table. You'll see it when you get there.
+I'm calling on all Perl Monger groups to add their next meeting to [The Meetings Page](https://github.com/perlorg/www.pm.org/wiki/The-Meetings-Page). The format is a simple table. You'll see it when you get there.
 
 I am convinced that if all the PM groups start getting input and interest from all over the world instead of being isolated in our geographic locations, we are going to discover that Perl is *far* from "dead". Let's go!
