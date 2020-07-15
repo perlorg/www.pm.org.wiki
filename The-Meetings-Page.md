@@ -3,6 +3,7 @@ Enter your next meeting in the table below. Order by date descending, org alphab
 The Perl Weekly editors would also love to share your event on [the Perl Weekly](https://perlweekly.com/events.html) site and in the newsletter.
 To make that easy, after you added the event here, please send a pull-request adding your event to [this JSON file](https://github.com/szabgab/perlweekly/blob/master/src/events.json) as well.
 
+Any questions? Send an email to [me](mailto:matthew.persico@gmail.com).
 |When|Org|Where|Language|Notes|
 |-|-|-|-|-|
 |2020/07/14 19:00 America/Los Angeles (UTC-7:00)|SanDiego.pm|https://us02web.zoom.us/j/89639199931|English|http://blogs.perl.org/users/bob/2020/07/sandiegopm-meeting-tuesday-july-14th-2020.html|
