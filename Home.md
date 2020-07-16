@@ -4,7 +4,7 @@ The pm.org site is a great site for resources and information about Perl Monger 
 
 But...
 
-There's no place to announce meetings. As said in https://github.com/perlorg/www.pm.org/issues/152:
+...there's no place to announce meetings. As said in https://github.com/perlorg/www.pm.org/issues/152:
 
 ```
 When PM meetings were local this was not an issue. But now that we're all virutaling, why not post upcoming meetings in one place so we can go "visit" other groups? Can we open up a page (.md) where people could put up their upcoming meetings?
