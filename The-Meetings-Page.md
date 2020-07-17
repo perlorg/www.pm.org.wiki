@@ -1,9 +1,9 @@
-# The Meetings Page
+## How to Participate
 
-Enter your next Perl Mongers meeting in the table below, ordered by date and org, ascending. You can lookup the TZDatabase timezones [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). And if anyone asks where you found out about their meeting, give them this page's URL. Maybe give it to them even if they didn't ask. 😄 
+Enter your next Perl Mongers meeting in the [Upcoming](#upcoming) table below, ordered by date and org, ascending. You can lookup the TZDatabase timezones [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). Older meetings will be kept for a while in the [Past](#past) table. And if anyone asks where you found out about their meeting, give them this page's URL. Maybe give it to them if you didn't find out here. Or even if they didn't ask. 😄 
 
-The Perl Weekly editors would also love to share your event on [the Perl Weekly](https://perlweekly.com/events.html) site and in the newsletter.
-To make that easy, after you added the event here, please send a pull-request adding your event to [this JSON file](https://github.com/szabgab/perlweekly/blob/master/src/events.json) as well.
+The Perl Weekly editors would also love to share your event on the [Perl Weekly](https://perlweekly.com/events.html) site and in the newsletter.
+Doing so is *very* easy; after you've added the event here, just send a pull-request adding your event to [this JSON file](https://github.com/szabgab/perlweekly/blob/master/src/events.json). In fact, if you try to edit the file in GitHub itself, GitHub will do all the forking and branching for you; how easy is that?
 
 Any questions? Send an email to [me](mailto:matthew.persico@gmail.com).
 
