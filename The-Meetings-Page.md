@@ -12,9 +12,6 @@ Any questions? Send an email to [me](mailto:matthew.persico@gmail.com).
 ## Upcoming
 |When|Org|Where|Language|Notes|
 |-|-|-|-|-|
-|2020/08/11 19:00 Europe/Amsterdam (UTC+2:00)|Amsterdam.pm|https://meet.jit.si/amsterdam.pm|Dutch/English||
-|2020/08/12 17:30 America/Indiana/Indianapolis (UTC-4:00)|Purdue.pm|https://meet.jit.si/HackLafayetteCoffee|English|Signup: https://www.meetup.com/hacklafayette/events/jdxwsrybclbqb/|
-|2020/08/13 18:00-21:00 America/Chicago (UTC-5:00)|Houston.pm|See info at http://houston.pm.org/announce_meeting.html|English|James Keenan will present Perl 7: An Opinionated Introduction.|
 |2020-09-09 17:30:00 America/Indiana/Indianapolis (UTC-4:00)|Purdue.pm|https://meet.jit.si/HackLafayetteCoffee|English|Joel Berger - Awaiting Mojolicious — Purdue Perl Mongers Signup: https://www.meetup.com/hacklafayette/events/jdxwsrybcmbmb/|
 
 ## Past
@@ -24,6 +21,9 @@ Any questions? Send an email to [me](mailto:matthew.persico@gmail.com).
 |2020/07/23 18:30 America/Chicago (UTC-5:00)|Chicago.pm|https://meet.google.com/aze-unbw-bcu|English|http://blogs.perl.org/users/david_mertens/2020/07/chicagopm-virtual-meeting-july-23.html|
 |2020/07/29 18:00 America/New_York (UTC-4:00)|Charlotte.pm|https://www.meetup.com/charlotte-pm/events/271954017/|English|What's a Quarren?|
 |2020/07/30 19:00 America/Toronto (UTC-4:00)|Toronto.pm|https://www.meetup.com/Toronto-Perl-Mongers/events/dtdtrrybckbfc/|English|Remote meeting link is posted to the Meetup site 15 minutes before the meeting|
+|2020/08/11 19:00 Europe/Amsterdam (UTC+2:00)|Amsterdam.pm|https://meet.jit.si/amsterdam.pm|Dutch/English||
+|2020/08/12 17:30 America/Indiana/Indianapolis (UTC-4:00)|Purdue.pm|https://meet.jit.si/HackLafayetteCoffee|English|Signup: https://www.meetup.com/hacklafayette/events/jdxwsrybclbqb/|
+|2020/08/13 18:00-21:00 America/Chicago (UTC-5:00)|Houston.pm|See info at http://houston.pm.org/announce_meeting.html|English|James Keenan will present Perl 7: An Opinionated Introduction.|
 
 
 
