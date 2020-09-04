@@ -13,6 +13,7 @@ Any questions? Send an email to [me](mailto:matthew.persico@gmail.com).
 |When|Org|Where|Language|Notes|
 |-|-|-|-|-|
 |2020-09-09 17:30:00 America/Indiana/Indianapolis (UTC-4:00)|Purdue.pm|https://meet.jit.si/HackLafayetteCoffee|English|Joel Berger - Awaiting Mojolicious — Purdue Perl Mongers Signup: https://www.meetup.com/hacklafayette/events/jdxwsrybcmbmb/|
+|2020/09/30 18:00 America/New_York (UTC-4:00)|Charlotte.pm|https://www.meetup.com/charlotte-pm/events/272743098/|English|The Perl Many-Core Engine|
 
 ## Past
 |When|Org|Where|Language|Notes|
