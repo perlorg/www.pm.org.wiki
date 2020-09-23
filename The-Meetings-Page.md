@@ -12,7 +12,6 @@ Any questions? Send an email to [me](mailto:matthew.persico@gmail.com).
 ## Upcoming
 |When|Org|Where|Language|Notes|
 |-|-|-|-|-|
-|2020-09-09 17:30:00 America/Indiana/Indianapolis (UTC-4:00)|Purdue.pm|https://meet.jit.si/HackLafayetteCoffee|English|Joel Berger - Awaiting Mojolicious — Purdue Perl Mongers Signup: https://www.meetup.com/hacklafayette/events/jdxwsrybcmbmb/|
 |2020/09/30 18:00 America/New_York (UTC-4:00)|Charlotte.pm|https://www.meetup.com/charlotte-pm/events/272743098/|English|The Perl Many-Core Engine|
 
 ## Past
@@ -25,7 +24,7 @@ Any questions? Send an email to [me](mailto:matthew.persico@gmail.com).
 |2020/08/11 19:00 Europe/Amsterdam (UTC+2:00)|Amsterdam.pm|https://meet.jit.si/amsterdam.pm|Dutch/English||
 |2020/08/12 17:30 America/Indiana/Indianapolis (UTC-4:00)|Purdue.pm|https://meet.jit.si/HackLafayetteCoffee|English|Signup: https://www.meetup.com/hacklafayette/events/jdxwsrybclbqb/|
 |2020/08/13 18:00-21:00 America/Chicago (UTC-5:00)|Houston.pm|See info at http://houston.pm.org/announce_meeting.html|English|James Keenan will present Perl 7: An Opinionated Introduction.|
-
+|2020-09-09 17:30:00 America/Indiana/Indianapolis (UTC-4:00)|Purdue.pm|https://meet.jit.si/HackLafayetteCoffee|English|Joel Berger - Awaiting Mojolicious — Purdue Perl Mongers Signup: https://www.meetup.com/hacklafayette/events/jdxwsrybcmbmb/|
 
 
 
