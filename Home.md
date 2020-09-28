@@ -16,6 +16,6 @@ to which @jhannah replied:
 
 Sooooooo...
 
-I'm calling on all Perl Monger groups to add their next meeting to [The Meetings Page](https://github.com/perlorg/www.pm.org/wiki/The-Meetings-Page). The format is a simple table. You'll see it when you get there.
+I originally started curating [The Meetings Page](https://github.com/perlorg/www.pm.org/wiki/The-Meetings-Page) here on this Wiki. However, it turns out that the editors of the list at [Perl Weekly Events](https://perlweekly.com/events.html) do a better job of keeping things up to date. So, I have retired the wiki page and instead refer you to that list and to the [Perl Weekly Newsletter](https://perlweekly.com), to which they would also love you to [subscribe](https://perlweekly.com/register.html). 
 
-I am convinced that if all the PM groups start getting input and interest from all over the world instead of being isolated in our geographic locations, we are going to discover that Perl is *far* from "dead". Let's go!
+Adding your event to the list and newsletter is *very* easy; just send a pull-request adding your event to [this JSON file](https://github.com/szabgab/perlweekly/blob/master/src/events.json). In fact, if you simply edit the JSON file in GitHub itself, GitHub will do all the forking and branching for you; how easy is that?
